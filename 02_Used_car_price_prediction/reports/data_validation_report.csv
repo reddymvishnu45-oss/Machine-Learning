@@ -1,0 +1,9 @@
+Validation Check,Status
+Dataset Not Empty,Passed
+Schema Validation,Passed
+Data Type Validation,Passed
+Missing Value Validation,Passed
+Duplicate Validation,Passed
+Model Year Validation,Passed
+Mileage Validation,Passed
+Price Validation,Passed

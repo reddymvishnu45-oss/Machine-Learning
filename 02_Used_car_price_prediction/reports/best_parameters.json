@@ -1,0 +1,10 @@
+{
+    "model__random_strength": 2,
+    "model__loss_function": "MAE",
+    "model__learning_rate": 0.03,
+    "model__l2_leaf_reg": 7,
+    "model__iterations": 1000,
+    "model__depth": 8,
+    "model__bootstrap_type": "Bayesian",
+    "model__bagging_temperature": 0.5
+}
